@@ -438,7 +438,7 @@ const PANELS: Panel[] = [
     tab: "VICTORIA, AUSTRALIA",
     tabColor: PURPLE,
     headline: "LABOR SWEPT OUT IN VICTORIA",
-    sub: "WILSON, 36, FIRST WOMAN PREMIER.",
+    sub: "WILSON, 36, FIRST WOMAN LIBERAL PREMIER.",
     draw: drawParliament,
   },
 ];
